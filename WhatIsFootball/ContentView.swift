@@ -20,7 +20,7 @@ struct ContentView: View {
               .resizable()
               .scaledToFit()
               .foregroundStyle(.blue)
-            //learn ViewModifier to make the code look better and write these repetitve code block as a one modifier
+            
             Image(systemName: "figure.australian.football")
               .resizable()
               .scaledToFit()
